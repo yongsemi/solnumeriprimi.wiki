@@ -42,7 +42,6 @@ kWh is a measure of energy (Involves Power &Time).
 
 Energy is defined as the capacity to do work, such as hashing (mining). If you run a 3,000-watt Antminer T17+ for one hour, you’ve used 3,000 watt-hours, or 3.0 kWh. In other words, 3.0 kWh is the amount of energy you need to run a T17+ for an hour.
 
-![image](https://github.com/yongsemi/solnumeriprimi/assets/61044055/3d78f18c-6d6a-4d9e-a0f5-98a19806274a)
 
 Usually the ASICs specs come with a +/- 10% and seem to get overclocked their reported energy consumption pretty easily. So if a T17+ says it consumes 3.0 it will likely go considerably higher. For simplicity lets assume no overclocking.
 

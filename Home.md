@@ -114,3 +114,16 @@ Power Calculations:
 1 kilowatt is one thousand (1,000) watts
 1 megawatt is one million (1,000,000) watts
 1 gigawatt is one billion (1,000,000,000) watts
+
+
+---
+According to Mike Murray, creator of The Geek Pub, a $2500 ASIC miner is as powerful as 400 GPUs, or 12,000 CPUs, which would cost $18 million. For reference, as of February 2018, the Bitmain Antminer S9 possessed the highest available hashrate at ~14 TH/s, with an efficiency of ~0.1 Joule per GH/s, and cost $3200 on Amazon, not including the power supply.
+
+Downsides of the mining business
+
+A first downside of the surge of huge mining business is that the increased hashing power in the network considerably raises the difficulty rate. This, together with the sky-high prices of ASIC miners, has made mining on personal computers impossible for common users, which conflicts with the original spirit that absolutely anyone can mine Bitcoin for themselves, without having to pay fees to a third party.
+
+Mining power may become distributed throughout several large companies that will either lend this power or mine bitcoins for themselves. If the second scenario plays out, user-based mining will disappear altogether.
+
+Another big problem is that any one company may lay hold of 51% of the network’s computing power, successfully monopolizing control of the protocol.
+
